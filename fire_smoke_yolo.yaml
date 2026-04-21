@@ -1,0 +1,5 @@
+train: D:\VIT\Projects\fire detection and alert systen - Copy\fire_smoke\train\images
+val: D:\VIT\Projects\fire detection and alert systen - Copy\fire_smoke\val\images
+nc: 1
+names:
+- fire

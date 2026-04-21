@@ -1,0 +1,11 @@
+CN2VF-NET CLASSIFICATION REPORT
+======================================================================
+
+              precision    recall  f1-score   support
+
+        Fire       0.00      0.00      0.00       0.0
+     Neutral       0.00      0.00      0.00      20.0
+
+    accuracy                           0.00      20.0
+   macro avg       0.00      0.00      0.00      20.0
+weighted avg       0.00      0.00      0.00      20.0
